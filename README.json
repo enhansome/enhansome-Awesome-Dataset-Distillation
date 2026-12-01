@@ -508,7 +508,7 @@
                 "open_issues": 2,
                 "owner": "gszfwsb",
                 "repo": "NCFM",
-                "stars": 415,
+                "stars": 414,
                 "topics": [
                   "computer-vision",
                   "data-centric-ai",
@@ -1973,7 +1973,7 @@
                 "open_issues": 0,
                 "owner": "MaximeVandegar",
                 "repo": "Papers-in-100-Lines-of-Code",
-                "stars": 2918,
+                "stars": 2917,
                 "topics": [
                   "3d",
                   "aes",
@@ -5272,7 +5272,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T20:41:23.908Z",
+    "last_updated": "2026-12-01T02:34:57.293Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome papers on dataset distillation and related applications.",
