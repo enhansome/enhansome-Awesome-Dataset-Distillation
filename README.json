@@ -1973,7 +1973,7 @@
                 "open_issues": 0,
                 "owner": "MaximeVandegar",
                 "repo": "Papers-in-100-Lines-of-Code",
-                "stars": 2917,
+                "stars": 2919,
                 "topics": [
                   "3d",
                   "aes",
@@ -5272,7 +5272,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T02:34:57.293Z",
+    "last_updated": "2026-12-02T10:59:04.009Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome papers on dataset distillation and related applications.",
@@ -5284,7 +5284,7 @@
       "open_issues": 2,
       "owner": "Guang000",
       "repo": "Awesome-Dataset-Distillation",
-      "stars": 1984,
+      "stars": 1986,
       "topics": [
         "awesome-list",
         "deep-learning"
