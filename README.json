@@ -15,11 +15,11 @@
             "id": 899403435,
             "language": "HTML",
             "license": "NOASSERTION",
-            "last_commit": "2025-06-13T16:23:37Z",
+            "last_commit": "2026-12-28T02:15:14Z",
             "open_issues": 0,
             "owner": "NUS-HPC-AI-Lab",
             "repo": "DD-Ranking",
-            "stars": 72,
+            "stars": 73,
             "topics": []
           },
           "first_seen": "2026-08-28T22:27:55.001Z"
@@ -40,10 +40,31 @@
             "open_issues": 0,
             "owner": "00why00",
             "repo": "S2RL",
-            "stars": 52,
+            "stars": 48,
             "topics": []
           },
           "first_seen": "2026-11-02T21:47:13.492Z"
+        },
+        {
+          "node_type": "item",
+          "title": "[2026/12/17] Dataset Distillation via Drifting",
+          "description": "(George Cazenavette et al., NeurIPS 2026) :globe_with_meridians: :octocat: :book:",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Code for Dataset Distillation via Drifting (NeurIPS 2026)",
+            "homepage": null,
+            "id": 1453132910,
+            "language": "Python",
+            "license": "NOASSERTION",
+            "last_commit": "2026-11-13T17:11:20Z",
+            "open_issues": 1,
+            "owner": "GeorgeCazenavette",
+            "repo": "drifting-distillation",
+            "stars": 23,
+            "topics": []
+          },
+          "first_seen": "2027-01-01T20:10:18.361Z"
         },
         {
           "node_type": "item",
@@ -76,16 +97,37 @@
             "description": "Closed-Form Linear-Probe Dataset Distillation for Pre-trained Vision Models (NeurIPS 2026)",
             "homepage": "https://guang000.github.io/CLP-DD-Webpage/",
             "id": 1328869416,
-            "language": null,
+            "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-09-26T05:40:14Z",
+            "last_commit": "2026-12-17T12:44:33Z",
             "open_issues": 0,
             "owner": "Guang000",
             "repo": "CLP-DD",
-            "stars": 2,
+            "stars": 3,
             "topics": []
           },
           "first_seen": "2026-11-02T21:47:13.492Z"
+        },
+        {
+          "node_type": "item",
+          "title": "[2026/12/17] Model Distribution-Aware Multimodal Dataset Distillation",
+          "description": "(Jiajun Shen & Yonglin Wu et al., NeurIPS 2026) :octocat: :book:",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "[NeurIPS 2026] Model Distribution-Aware Multimodal Dataset Distillation (MDA-DD)",
+            "homepage": null,
+            "id": 1443931731,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-12-04T15:35:25Z",
+            "open_issues": 0,
+            "owner": "Jun-Shen04-Jia",
+            "repo": "MDA-DD",
+            "stars": 1,
+            "topics": []
+          },
+          "first_seen": "2027-01-01T20:10:18.361Z"
         }
       ],
       "title": "Latest Updates"
@@ -109,7 +151,7 @@
             "open_issues": 11,
             "owner": "ssnl",
             "repo": "dataset-distillation",
-            "stars": 831,
+            "stars": 833,
             "topics": []
           },
           "first_seen": "2026-08-28T22:27:55.001Z"
@@ -160,7 +202,7 @@
                 "open_issues": 4,
                 "owner": "VICO-UoE",
                 "repo": "DatasetCondensation",
-                "stars": 545,
+                "stars": 546,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:27:55.001Z"
@@ -181,7 +223,7 @@
                 "open_issues": 4,
                 "owner": "VICO-UoE",
                 "repo": "DatasetCondensation",
-                "stars": 545,
+                "stars": 546,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:27:55.001Z"
@@ -202,7 +244,7 @@
                 "open_issues": 9,
                 "owner": "GeorgeCazenavette",
                 "repo": "mtt-distillation",
-                "stars": 441,
+                "stars": 443,
                 "topics": [
                   "artificial-intelligence",
                   "computer-vision",
@@ -308,7 +350,7 @@
                 "id": 601501100,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2023-03-14T01:55:45Z",
+                "last_commit": "2026-12-18T03:41:22Z",
                 "open_issues": 2,
                 "owner": "SJShin-AI",
                 "repo": "LCMat",
@@ -487,7 +529,7 @@
                 "open_issues": 4,
                 "owner": "VICO-UoE",
                 "repo": "DatasetCondensation",
-                "stars": 545,
+                "stars": 546,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:27:55.001Z"
@@ -508,7 +550,7 @@
                 "open_issues": 2,
                 "owner": "gszfwsb",
                 "repo": "NCFM",
-                "stars": 414,
+                "stars": 415,
                 "topics": [
                   "computer-vision",
                   "data-centric-ai",
@@ -555,7 +597,7 @@
                 "open_issues": 0,
                 "owner": "Liu-Hy",
                 "repo": "WMDD",
-                "stars": 54,
+                "stars": 53,
                 "topics": [
                   "dataset-distillation",
                   "distillation",
@@ -624,7 +666,7 @@
                 "open_issues": 3,
                 "owner": "Hansong-Zhang",
                 "repo": "M3D",
-                "stars": 26,
+                "stars": 27,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:27:55.001Z"
@@ -687,7 +729,7 @@
                 "open_issues": 1,
                 "owner": "Hansong-Zhang",
                 "repo": "DANCE",
-                "stars": 8,
+                "stars": 9,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:27:55.001Z"
@@ -757,7 +799,7 @@
                 "open_issues": 69,
                 "owner": "google",
                 "repo": "neural-tangents",
-                "stars": 2384,
+                "stars": 2387,
                 "topics": [
                   "bayesian-inference",
                   "bayesian-networks",
@@ -792,7 +834,7 @@
                 "open_issues": 69,
                 "owner": "google",
                 "repo": "neural-tangents",
-                "stars": 2384,
+                "stars": 2387,
                 "topics": [
                   "bayesian-inference",
                   "bayesian-networks",
@@ -942,7 +984,7 @@
                 "open_issues": 0,
                 "owner": "cvlab-yonsei",
                 "repo": "FYI",
-                "stars": 60,
+                "stars": 61,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:27:55.001Z"
@@ -1301,6 +1343,27 @@
                 },
                 {
                   "node_type": "item",
+                  "title": "Taming Diffusion for Dataset Distillation with High Representativeness",
+                  "description": "(Lin Zhao et al., ICML 2025) :octocat: :book:",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "[ICML 2025] Taming Diffusion for Dataset Distillation with High Representativeness",
+                    "homepage": null,
+                    "id": 986775387,
+                    "language": "Python",
+                    "license": null,
+                    "last_commit": "2025-08-24T20:10:30Z",
+                    "open_issues": 1,
+                    "owner": "lin-zhao-resoLve",
+                    "repo": "D3HR",
+                    "stars": 18,
+                    "topics": []
+                  },
+                  "first_seen": "2026-08-28T22:27:55.001Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "Influence-Guided Diffusion for Dataset Distillation",
                   "description": "(Mingyang Chen et al., ICLR 2025) :octocat: :book:",
                   "children": [],
@@ -1322,27 +1385,6 @@
                 },
                 {
                   "node_type": "item",
-                  "title": "Taming Diffusion for Dataset Distillation with High Representativeness",
-                  "description": "(Lin Zhao et al., ICML 2025) :octocat: :book:",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "[ICML 2025] Taming Diffusion for Dataset Distillation with High Representativeness",
-                    "homepage": null,
-                    "id": 986775387,
-                    "language": "Python",
-                    "license": null,
-                    "last_commit": "2025-08-24T20:10:30Z",
-                    "open_issues": 1,
-                    "owner": "lin-zhao-resoLve",
-                    "repo": "D3HR",
-                    "stars": 17,
-                    "topics": []
-                  },
-                  "first_seen": "2026-08-28T22:27:55.001Z"
-                },
-                {
-                  "node_type": "item",
                   "title": "Dataset Distillation via Vision-Language Category Prototype",
                   "description": "(Yawen Zou & Guang Li et al., ICCV 2025) :globe_with_meridians: :octocat: :book:",
                   "children": [],
@@ -1353,32 +1395,11 @@
                     "id": 1010980876,
                     "language": "Python",
                     "license": null,
-                    "last_commit": "2026-03-20T23:39:26Z",
+                    "last_commit": "2026-12-03T01:13:33Z",
                     "open_issues": 0,
                     "owner": "zou-yawen",
                     "repo": "Dataset-Distillation-via-Vision-Language-Category-Prototype",
-                    "stars": 17,
-                    "topics": []
-                  },
-                  "first_seen": "2026-08-28T22:27:55.001Z"
-                },
-                {
-                  "node_type": "item",
-                  "title": "Generative Dataset Distillation Based on Diffusion Model",
-                  "description": "(Duo Su & Junjie Hou & Guang Li et al., ECCV 2024 Workshop) :octocat: :book:",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "The Third Place Winner in Generative Track of the ECCV 2024 DD Challenge",
-                    "homepage": null,
-                    "id": 837765644,
-                    "language": "Python",
-                    "license": "Apache-2.0",
-                    "last_commit": "2024-10-11T12:42:12Z",
-                    "open_issues": 0,
-                    "owner": "Guang000",
-                    "repo": "Generative-Dataset-Distillation-Based-on-Diffusion-Model",
-                    "stars": 11,
+                    "stars": 16,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:27:55.001Z"
@@ -1399,6 +1420,27 @@
                     "open_issues": 0,
                     "owner": "2018cx",
                     "repo": "GADC",
+                    "stars": 13,
+                    "topics": []
+                  },
+                  "first_seen": "2026-08-28T22:27:55.001Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "Generative Dataset Distillation Based on Diffusion Model",
+                  "description": "(Duo Su & Junjie Hou & Guang Li et al., ECCV 2024 Workshop) :octocat: :book:",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "The Third Place Winner in Generative Track of the ECCV 2024 DD Challenge",
+                    "homepage": null,
+                    "id": 837765644,
+                    "language": "Python",
+                    "license": "Apache-2.0",
+                    "last_commit": "2024-10-11T12:42:12Z",
+                    "open_issues": 0,
+                    "owner": "Guang000",
+                    "repo": "Generative-Dataset-Distillation-Based-on-Diffusion-Model",
                     "stars": 11,
                     "topics": []
                   },
@@ -1553,27 +1595,6 @@
                 },
                 {
                   "node_type": "item",
-                  "title": "DIVER: Diving Deeper into Distilled Data via Expressive Semantic Recovery",
-                  "description": "(Qianxin Xia et al., ICML 2026) :octocat: :book:",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "Official implementation of \"DIVER: Diving Deeper into Distilled Data via Expressive Semantic Recovery\" (Accepted by ICML 2026).",
-                    "homepage": null,
-                    "id": 1235347227,
-                    "language": "Python",
-                    "license": null,
-                    "last_commit": "2026-08-05T03:27:06Z",
-                    "open_issues": 1,
-                    "owner": "einsteinxia",
-                    "repo": "DIVER",
-                    "stars": 3,
-                    "topics": []
-                  },
-                  "first_seen": "2026-08-28T22:27:55.001Z"
-                },
-                {
-                  "node_type": "item",
                   "title": "Set-Coupled Guidance: Set-Level Coordination in Diffusion-Based Dataset Distillation",
                   "description": "(Ziang Gan et al., ICML 2026) :octocat: :book:",
                   "children": [],
@@ -1616,7 +1637,7 @@
                     "open_issues": 0,
                     "owner": "Oshikaka",
                     "repo": "HIERAMP",
-                    "stars": 2,
+                    "stars": 3,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:27:55.001Z"
@@ -1973,7 +1994,7 @@
                 "open_issues": 0,
                 "owner": "MaximeVandegar",
                 "repo": "Papers-in-100-Lines-of-Code",
-                "stars": 2919,
+                "stars": 2926,
                 "topics": [
                   "3d",
                   "aes",
@@ -2015,7 +2036,7 @@
                 "open_issues": 0,
                 "owner": "clbonet",
                 "repo": "Flowing_Datasets_with_WoW_Gradient_Flows",
-                "stars": 21,
+                "stars": 22,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:27:55.001Z"
@@ -2317,7 +2338,7 @@
                 "open_issues": 1,
                 "owner": "VILA-Lab",
                 "repo": "DELT",
-                "stars": 28,
+                "stars": 29,
                 "topics": [
                   "dataset-condensation",
                   "dataset-distillation",
@@ -2470,32 +2491,11 @@
                 "open_issues": 0,
                 "owner": "Jiacheng8",
                 "repo": "HALD",
-                "stars": 8,
+                "stars": 7,
                 "topics": [
                   "dataset-distillation",
                   "label-usage"
                 ]
-              },
-              "first_seen": "2026-08-28T22:27:55.001Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Curriculum Dataset Distillation",
-              "description": "(Zhiheng Ma & Anjia Cao et al., TIP 2025) :octocat: :book:",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 946655942,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2025-07-08T05:03:46Z",
-                "open_issues": 1,
-                "owner": "MIV-XJTU",
-                "repo": "CUDD",
-                "stars": 4,
-                "topics": []
               },
               "first_seen": "2026-08-28T22:27:55.001Z"
             },
@@ -2515,6 +2515,27 @@
                 "open_issues": 1,
                 "owner": "BeCarefulOfYournaoke",
                 "repo": "BPS",
+                "stars": 5,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T22:27:55.001Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Curriculum Dataset Distillation",
+              "description": "(Zhiheng Ma & Anjia Cao et al., TIP 2025) :octocat: :book:",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 946655942,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2025-07-08T05:03:46Z",
+                "open_issues": 1,
+                "owner": "MIV-XJTU",
+                "repo": "CUDD",
                 "stars": 4,
                 "topics": []
               },
@@ -2690,7 +2711,7 @@
                 "open_issues": 0,
                 "owner": "junhyeok9712",
                 "repo": "PDS",
-                "stars": 10,
+                "stars": 11,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:27:55.001Z"
@@ -2707,8 +2728,8 @@
                 "id": 890647879,
                 "language": "Jupyter Notebook",
                 "license": null,
-                "last_commit": "2025-04-14T12:49:04Z",
-                "open_issues": 3,
+                "last_commit": "2026-12-27T19:24:28Z",
+                "open_issues": 0,
                 "owner": "sakshamsingh1",
                 "repo": "AVDD",
                 "stars": 8,
@@ -2799,6 +2820,27 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T22:27:55.001Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Model Distribution-Aware Multimodal Dataset Distillation",
+              "description": "(Jiajun Shen & Yonglin Wu et al., NeurIPS 2026) :octocat: :book:",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "[NeurIPS 2026] Model Distribution-Aware Multimodal Dataset Distillation (MDA-DD)",
+                "homepage": null,
+                "id": 1443931731,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-12-04T15:35:25Z",
+                "open_issues": 0,
+                "owner": "Jun-Shen04-Jia",
+                "repo": "MDA-DD",
+                "stars": 1,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T20:10:18.361Z"
             },
             {
               "node_type": "item",
@@ -2897,6 +2939,27 @@
             },
             {
               "node_type": "item",
+              "title": "Dataset Distillation via Drifting",
+              "description": "(George Cazenavette et al., NeurIPS 2026) :globe_with_meridians: :octocat: :book:",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Code for Dataset Distillation via Drifting (NeurIPS 2026)",
+                "homepage": null,
+                "id": 1453132910,
+                "language": "Python",
+                "license": "NOASSERTION",
+                "last_commit": "2026-11-13T17:11:20Z",
+                "open_issues": 1,
+                "owner": "GeorgeCazenavette",
+                "repo": "drifting-distillation",
+                "stars": 23,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T20:10:18.361Z"
+            },
+            {
+              "node_type": "item",
               "title": "Efficiency for Free: Ideal Data Are Transportable Representations",
               "description": "(Peng Sun et al., NeurIPS 2024) :octocat: :book:",
               "children": [],
@@ -2989,13 +3052,13 @@
                 "description": "Closed-Form Linear-Probe Dataset Distillation for Pre-trained Vision Models (NeurIPS 2026)",
                 "homepage": "https://guang000.github.io/CLP-DD-Webpage/",
                 "id": 1328869416,
-                "language": null,
+                "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-09-26T05:40:14Z",
+                "last_commit": "2026-12-17T12:44:33Z",
                 "open_issues": 0,
                 "owner": "Guang000",
                 "repo": "CLP-DD",
-                "stars": 2,
+                "stars": 3,
                 "topics": []
               },
               "first_seen": "2026-11-02T21:47:13.492Z"
@@ -3040,11 +3103,11 @@
                 "id": 899403435,
                 "language": "HTML",
                 "license": "NOASSERTION",
-                "last_commit": "2025-06-13T16:23:37Z",
+                "last_commit": "2026-12-28T02:15:14Z",
                 "open_issues": 0,
                 "owner": "NUS-HPC-AI-Lab",
                 "repo": "DD-Ranking",
-                "stars": 72,
+                "stars": 73,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:27:55.001Z"
@@ -3376,8 +3439,8 @@
                 "id": 944817842,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2025-06-18T08:24:28Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-22T17:49:07Z",
+                "open_issues": 2,
                 "owner": "openmedlab",
                 "repo": "BrainMVP",
                 "stars": 92,
@@ -3443,7 +3506,7 @@
                 "open_issues": 0,
                 "owner": "Bian-jh",
                 "repo": "HoP-TM",
-                "stars": 4,
+                "stars": 5,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:27:55.001Z"
@@ -3774,7 +3837,7 @@
                 "open_issues": 11,
                 "owner": "ChandlerBang",
                 "repo": "GCond",
-                "stars": 148,
+                "stars": 149,
                 "topics": [
                   "data-efficient-learning",
                   "dataset-distillation",
@@ -3901,7 +3964,7 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2024-07-02T13:32:38Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "liuyang-tian",
                 "repo": "GDEM",
                 "stars": 16,
@@ -4008,10 +4071,10 @@
                     "language": null,
                     "license": null,
                     "last_commit": "2026-11-19T20:57:55Z",
-                    "open_issues": 0,
+                    "open_issues": 1,
                     "owner": "Emory-Melody",
                     "repo": "awesome-graph-reduction",
-                    "stars": 190,
+                    "stars": 189,
                     "topics": [
                       "coreset-selection",
                       "dataset-distillation",
@@ -4064,7 +4127,7 @@
                     "open_issues": 0,
                     "owner": "Frostland12138",
                     "repo": "Awesome-Graph-Scaling",
-                    "stars": 21,
+                    "stars": 22,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:27:55.001Z"
@@ -4141,7 +4204,7 @@
                     "open_issues": 0,
                     "owner": "superallen13",
                     "repo": "GCondenser",
-                    "stars": 14,
+                    "stars": 15,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:27:55.001Z"
@@ -4223,7 +4286,7 @@
                 "open_issues": 9,
                 "owner": "GeorgeCazenavette",
                 "repo": "mtt-distillation",
-                "stars": 441,
+                "stars": 443,
                 "topics": [
                   "artificial-intelligence",
                   "computer-vision",
@@ -5201,7 +5264,7 @@
                 "open_issues": 2,
                 "owner": "QianfengY",
                 "repo": "UniRain",
-                "stars": 30,
+                "stars": 32,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:27:55.001Z"
@@ -5257,7 +5320,7 @@
                 "open_issues": 0,
                 "owner": "00why00",
                 "repo": "S2RL",
-                "stars": 52,
+                "stars": 48,
                 "topics": []
               },
               "first_seen": "2026-11-02T21:47:13.492Z"
@@ -5272,7 +5335,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T10:59:04.009Z",
+    "last_updated": "2027-01-01T20:10:18.361Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome papers on dataset distillation and related applications.",
@@ -5280,17 +5343,17 @@
       "id": 501453265,
       "language": "HTML",
       "license": "MIT",
-      "last_commit": "2026-11-19T05:22:40Z",
-      "open_issues": 2,
+      "last_commit": "2026-12-21T03:48:30Z",
+      "open_issues": 1,
       "owner": "Guang000",
       "repo": "Awesome-Dataset-Distillation",
-      "stars": 1986,
+      "stars": 1991,
       "topics": [
         "awesome-list",
         "deep-learning"
       ]
     },
-    "original_repository_sha": "376868ae7e40303689edf4e1a49d4b8013d24fed",
+    "original_repository_sha": "df9bd3f3710213e9e35a1814081043fbb58bbdc7",
     "enhanced_repository": "enhansome/enhansome-Awesome-Dataset-Distillation",
     "enhanced_repository_description": null,
     "title": "Awesome Dataset Distillation with stars"
